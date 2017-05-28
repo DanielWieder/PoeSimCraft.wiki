@@ -12,10 +12,6 @@ This project is still in the earliest stages.
 2. Update the app.config files in the PoeCrafting project with the connection string for the database.
 3. Build and run the PoeCrafting project.
 
-License
-
-No License at the moment.
-
 ## To Do
 
 ### Alpha Feature List
