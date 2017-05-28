@@ -41,4 +41,4 @@ No License at the moment.
 
 ### R2 Feature List
 * The program will search stash tabs for on sale items that match steps in the crafting process and cost less than it would cost to craft. The user can specify a required savings amount per item.
-* The program will auto-price item prototypes by searching for the cheapest item that matches the criteria
+* The program will auto-price item prototypes by searching for the cheapest item for sale that matches the criteria
