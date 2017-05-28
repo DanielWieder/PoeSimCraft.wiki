@@ -4,7 +4,7 @@
 
 This project is for a desktop application allowing the user to simulate the crafting process of the video game Path of Exile. It allows the user to define a specific crafting process and see what the output would be over an arbitrarily large number of runs. This result can be compared to other crafting processes to discover the profitability of different techniques.
 
-This project is still in the earliest stages. 
+This project is in pre-alpha
 
 ### Installation
 
