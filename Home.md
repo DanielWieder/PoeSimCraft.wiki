@@ -30,10 +30,12 @@ This project is in pre-alpha
 * Add block chance to shields
 * Add crit chance to weapons
 * Add implicit data to items
-* Add metamods
-* Add Essences
 * The Affix table in the database should have a display friendly name.
 * The Affix table in the database should have a Tier property
+
+### R1 Feature List
+* Add metamods
+* Add Essences
 
 ### R2 Feature List
 * The program will search stash tabs for on sale items that match steps in the crafting process and cost less than it would cost to craft. The user can specify a required savings amount per item.
