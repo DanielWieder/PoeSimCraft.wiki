@@ -23,7 +23,7 @@ Completed
 * The program will display how many items matching the prototypes have been created
 * The user can view generated items that match item prototypes
 
-Todo:
+Todo
 * The program will display how much currency was spent at each step of the crafting process.
 * The program will display how many times and what percentage of items reached each step of the crafting process.
 * The program will use the currency amounts defined in the item prototypes calculate an estimated ROI
