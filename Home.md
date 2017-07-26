@@ -15,15 +15,18 @@ This project is in pre-alpha
 ## To Do
 
 ### Alpha Feature List
+Completed
 * The user can define a crafting process and see what the result would be.
 * The user can create item prototype matching a set of affixes
 * The user can define the currency value of each item prototypes
-* The user can define how long they want the crafting process to go on for. This can either be in terms of total currency spent or until a specific number of item prototypes have been created
-* The program will track how much currency was spent at each step of the crafting process.
-* The program will track how many times and what percentage of items reached each step of the crafting process.
-* The program will track how many items matching the prototypes have been created
-* The program will use the currency amounts defined in the item prototypes calculate an estimated ROI
+* The user can define how much currency they want to spend on the crafting process
+* The program will display how many items matching the prototypes have been created
 * The user can view generated items that match item prototypes
+
+Todo:
+* The program will display how much currency was spent at each step of the crafting process.
+* The program will display how many times and what percentage of items reached each step of the crafting process.
+* The program will use the currency amounts defined in the item prototypes calculate an estimated ROI
 * The user can update the currency amount for specific generated items that match item prototypes to get a better estimate of the ROI
 
 ### Beta Feature List
