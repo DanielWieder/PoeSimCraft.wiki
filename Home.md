@@ -38,6 +38,7 @@ Todo
 * The Affix table in the database should have a display friendly name.
 * The Affix table in the database should have a Tier property
 * When setting conditions, min/max affix values can be in terms of current value or max value, or tiers
+* When setting conditions, hybrid modifiers will have multiple min/max fields available
 
 ### R1 Feature List
 * Add metamods
