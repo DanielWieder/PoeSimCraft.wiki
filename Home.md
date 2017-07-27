@@ -27,7 +27,7 @@ Todo
 * The program will display how much currency was spent at each step of the crafting process.
 * The program will display how many times and what percentage of items reached each step of the crafting process.
 * The program will use the currency amounts defined in the item prototypes calculate an estimated ROI
-* When setting conditions, min/max affix values can be in terms of current value, max value, or affix tier
+* When setting conditions, min/max affix values can be in terms of current value or max value
 * When setting conditions, the min/max affix values will be automatically filled when the affix is selected and validated
 * Update the database for 3.0
 
@@ -37,6 +37,7 @@ Todo
 * Add implicit data to items
 * The Affix table in the database should have a display friendly name.
 * The Affix table in the database should have a Tier property
+* When setting conditions, min/max affix values can be in terms of current value or max value, or tiers
 
 ### R1 Feature List
 * Add metamods
