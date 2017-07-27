@@ -14,7 +14,7 @@ This project is in pre-alpha
 
 ## To Do
 
-### Alpha Feature List
+### Pre/Alpha Feature List
 Completed
 * The user can define a crafting process and see what the result would be.
 * The user can create item prototype matching a set of affixes
