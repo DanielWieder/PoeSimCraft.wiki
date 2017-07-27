@@ -29,7 +29,6 @@ Todo
 * The program will use the currency amounts defined in the item prototypes calculate an estimated ROI
 * When setting conditions, min/max affix values can be in terms of current value, max value, or affix tier
 * When setting conditions, the min/max affix values will be automatically filled when the affix is selected and validated
-* The "Next" button on the simulation page will visibly disable until it can be clicked
 * Update the database for 3.0
 
 ### Beta Feature List
