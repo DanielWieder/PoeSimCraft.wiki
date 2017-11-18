@@ -29,8 +29,6 @@ Completed
 * When setting conditions, the min/max affix values will be automatically filled when the affix is selected and validated
 
 Todo
-* Add block chance to shields
-* Add crit chance to weapons
 * Add implicit data to items
 
 ### Beta Feature List
