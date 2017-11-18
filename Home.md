@@ -30,6 +30,7 @@ Completed
 
 Todo
 * Add implicit data to items
+* Update Total/Elemental/Physical damage mods to apply to two-handed mods
 
 ### Beta Feature List
 * The program will display how much currency was spent at each step of the crafting process.
