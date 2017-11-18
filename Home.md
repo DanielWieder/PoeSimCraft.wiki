@@ -28,14 +28,10 @@ Completed
 * When setting conditions, min/max affix values can be in terms of current value or max value
 * When setting conditions, the min/max affix values will be automatically filled when the affix is selected and validated
 
-Todo
-* Add implicit data to items
-* Update Total/Elemental/Physical damage mods to apply to two-handed mods
-* Update item output to handle multi-property mods in a better way
-
 ### Beta Feature List
 * The program will display how much currency was spent at each step of the crafting process.
 * The program will display how many times and what percentage of items reached each step of the crafting process.
+* Add implicit data to items
 
 ### R1 Feature List
 * Add metamods
