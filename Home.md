@@ -29,13 +29,13 @@ Completed
 * When setting conditions, the min/max affix values will be automatically filled when the affix is selected and validated
 
 Todo
-* The program will display how much currency was spent at each step of the crafting process.
-* The program will display how many times and what percentage of items reached each step of the crafting process.
-
-### Beta Feature List
 * Add block chance to shields
 * Add crit chance to weapons
 * Add implicit data to items
+
+### Beta Feature List
+* The program will display how much currency was spent at each step of the crafting process.
+* The program will display how many times and what percentage of items reached each step of the crafting process.
 
 ### R1 Feature List
 * Add metamods
