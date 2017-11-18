@@ -22,23 +22,20 @@ Completed
 * The user can define how much currency they want to spend on the crafting process
 * The program will display how many items matching the prototypes have been created
 * The user can view generated items that match item prototypes
+* When setting conditions, min/max affix values can be in terms of current value or max value, or tiers
+* When setting conditions, hybrid modifiers will have multiple min/max fields available
+* The program will use the currency amounts defined in the item prototypes calculate an estimated ROI
+* When setting conditions, min/max affix values can be in terms of current value or max value
+* When setting conditions, the min/max affix values will be automatically filled when the affix is selected and validated
 
 Todo
 * The program will display how much currency was spent at each step of the crafting process.
 * The program will display how many times and what percentage of items reached each step of the crafting process.
-* The program will use the currency amounts defined in the item prototypes calculate an estimated ROI
-* When setting conditions, min/max affix values can be in terms of current value or max value
-* When setting conditions, the min/max affix values will be automatically filled when the affix is selected and validated
-* Update the database for 3.0
 
 ### Beta Feature List
 * Add block chance to shields
 * Add crit chance to weapons
 * Add implicit data to items
-* The Affix table in the database should have a display friendly name.
-* The Affix table in the database should have a Tier property
-* When setting conditions, min/max affix values can be in terms of current value or max value, or tiers
-* When setting conditions, hybrid modifiers will have multiple min/max fields available
 
 ### R1 Feature List
 * Add metamods
